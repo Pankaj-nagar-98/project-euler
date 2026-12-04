@@ -23,6 +23,7 @@ from solutions import (
     problem_019,
     problem_020,
     problem_021,
+    problem_022,
 )
 
 def test_problem_001():
@@ -122,5 +123,15 @@ def test_problem_021():
     assert problem_021.sum_proper_divisors(284) == 220
     # Test full sum of amicable numbers under 10000
     assert problem_021.solve(10000) == 31626
+
+def test_problem_022():
+    # Test alphabetical value example (COLIN -> 53) and 938th name in dataset
+    assert problem_022.alphabetical_value("COLIN") == 53
+    sorted_names = sorted(problem_022.load_names())
+    assert sorted_names[937] == "COLIN"
+    assert 938 * problem_022.alphabetical_value(sorted_names[937]) == 49714
+    # Test full total of name scores in p022_names.txt
+    assert problem_022.solve() == 871198282
+
 
 

@@ -10,7 +10,7 @@ A structured, mathematically optimized repository of **[Project Euler](https://p
 
 ## 📊 Progress Dashboard
 
-- **Total Solved:** 17 Problems
+- **Total Solved:** 18 Problems
 - **Languages:** Python 3
 - **Test Coverage:** 100% automated pytest suite
 
@@ -33,6 +33,7 @@ A structured, mathematically optimized repository of **[Project Euler](https://p
 | **019** | [Counting Sundays](https://projecteuler.net/problem=19) | [`problem_019.py`](solutions/problem_019.py) | < 0.2 ms | ✅ Solved |
 | **020** | [Factorial Digit Sum](https://projecteuler.net/problem=20) | [`problem_020.py`](solutions/problem_020.py) | ~0.1 ms | ✅ Solved |
 | **021** | [Amicable Numbers](https://projecteuler.net/problem=21) | [`problem_021.py`](solutions/problem_021.py) | ~3.5 ms | ✅ Solved |
+| **022** | [Names Scores](https://projecteuler.net/problem=22) | [`problem_022.py`](solutions/problem_022.py) | ~24 ms | ✅ Solved |
 
 ---
 
@@ -40,6 +41,8 @@ A structured, mathematically optimized repository of **[Project Euler](https://p
 
 ```
 project-euler/
+├── data/                    # External problem datasets
+│   └── p022_names.txt
 ├── solutions/               # Individual problem implementations
 │   ├── problem_001.py
 │   ├── problem_002.py
@@ -57,7 +60,8 @@ project-euler/
 │   ├── problem_018.py
 │   ├── problem_019.py
 │   ├── problem_020.py
-│   └── problem_021.py
+│   ├── problem_021.py
+│   └── problem_022.py
 ├── utils/                   # Shared mathematical helpers & decorators
 │   ├── __init__.py
 │   └── timing.py            # Precision execution timer
