@@ -24,6 +24,7 @@ from solutions import (
     problem_020,
     problem_021,
     problem_022,
+    problem_023,
 )
 
 def test_problem_001():
@@ -132,6 +133,14 @@ def test_problem_022():
     assert 938 * problem_022.alphabetical_value(sorted_names[937]) == 49714
     # Test full total of name scores in p022_names.txt
     assert problem_022.solve() == 871198282
+
+def test_problem_023():
+    # Smallest abundant number is 12; smallest sum of two abundant numbers is 24
+    assert problem_023.abundant_numbers(12) == [12]
+    assert problem_023.solve(24) == sum(range(1, 24))
+    # Test full sum of positive integers that cannot be written as sum of two abundant numbers
+    assert problem_023.solve() == 4179871
+
 
 
 
