@@ -54,17 +54,28 @@ def sum_non_abundant_sums(limit: int = DEFAULT_LIMIT) -> int:
 
     abundants = abundant_numbers(limit)
     abundant_set = set(abundants)
+    even_abundant_set = {a for a in abundants if a % 2 == 0}
+    odd_abundants = [a for a in abundants if a % 2 == 1]
 
     total = 0
     for n in range(1, limit + 1):
-        half = n // 2
         is_abundant_sum = False
-        for a in abundants:
-            if a > half:
-                break
-            if (n - a) in abundant_set:
-                is_abundant_sum = True
-                break
+        if n % 2 == 1:
+            # An odd sum must be an odd abundant number plus an even abundant number.
+            for a in odd_abundants:
+                if a >= n:
+                    break
+                if (n - a) in even_abundant_set:
+                    is_abundant_sum = True
+                    break
+        else:
+            half = n // 2
+            for a in abundants:
+                if a > half:
+                    break
+                if (n - a) in abundant_set:
+                    is_abundant_sum = True
+                    break
         if not is_abundant_sum:
             total += n
 
