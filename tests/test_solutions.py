@@ -25,6 +25,7 @@ from solutions import (
     problem_021,
     problem_022,
     problem_023,
+    problem_024,
 )
 
 def test_problem_001():
@@ -140,6 +141,14 @@ def test_problem_023():
     assert problem_023.solve(24) == sum(range(1, 24))
     # Test full sum of positive integers that cannot be written as sum of two abundant numbers
     assert problem_023.solve() == 4179871
+
+def test_problem_024():
+    # Test example lexicographic permutations of 0, 1, 2
+    expected_012 = ["012", "021", "102", "120", "201", "210"]
+    assert [problem_024.solve("012", pos) for pos in range(1, 7)] == expected_012
+    # Test millionth lexicographic permutation of digits 0..9
+    assert problem_024.solve() == "2783915460"
+
 
 
 
