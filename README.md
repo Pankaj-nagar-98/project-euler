@@ -10,7 +10,7 @@ A structured, mathematically optimized repository of **[Project Euler](https://p
 
 ## 📊 Progress Dashboard
 
-- **Total Solved:** 21 Problems
+- **Total Solved:** 22 Problems
 - **Languages:** Python 3
 - **Test Coverage:** 100% automated pytest suite
 
@@ -37,6 +37,7 @@ A structured, mathematically optimized repository of **[Project Euler](https://p
 | **023** | [Non-Abundant Sums](https://projecteuler.net/problem=23) | [`problem_023.py`](solutions/problem_023.py) | ~160 ms | ✅ Solved |
 | **024** | [Lexicographic Permutations](https://projecteuler.net/problem=24) | [`problem_024.py`](solutions/problem_024.py) | < 0.05 ms | ✅ Solved |
 | **025** | [1000-digit Fibonacci Number](https://projecteuler.net/problem=25) | [`problem_025.py`](solutions/problem_025.py) | ~2.3 ms | ✅ Solved |
+| **026** | [Reciprocal Cycles](https://projecteuler.net/problem=26) | [`problem_026.py`](solutions/problem_026.py) | ~1.5 ms | ✅ Solved |
 
 ---
 
@@ -67,7 +68,8 @@ project-euler/
 │   ├── problem_022.py
 │   ├── problem_023.py
 │   ├── problem_024.py
-│   └── problem_025.py
+│   ├── problem_025.py
+│   └── problem_026.py
 ├── utils/                   # Shared mathematical helpers & decorators
 │   ├── __init__.py
 │   └── timing.py            # Precision execution timer

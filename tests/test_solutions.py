@@ -27,6 +27,7 @@ from solutions import (
     problem_023,
     problem_024,
     problem_025,
+    problem_026,
 )
 
 def test_problem_001():
@@ -157,6 +158,17 @@ def test_problem_025():
     assert problem_025.solve(3) == 12
     # Test first Fibonacci number to contain 1000 digits
     assert problem_025.solve(1000) == 4782
+
+def test_problem_026():
+    # Test examples from problem description: 1/2 terminating, 1/3 -> 1, 1/6 -> 1, 1/7 -> 6
+    assert problem_026.recurring_cycle_length(2) == 0
+    assert problem_026.recurring_cycle_length(3) == 1
+    assert problem_026.recurring_cycle_length(6) == 1
+    assert problem_026.recurring_cycle_length(7) == 6
+    assert problem_026.solve(10) == 7
+    # Test target d < 1000
+    assert problem_026.solve(1000) == 983
+
 
 
 
