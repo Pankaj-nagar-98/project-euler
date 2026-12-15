@@ -26,6 +26,7 @@ from solutions import (
     problem_022,
     problem_023,
     problem_024,
+    problem_025,
 )
 
 def test_problem_001():
@@ -148,6 +149,15 @@ def test_problem_024():
     assert [problem_024.solve("012", pos) for pos in range(1, 7)] == expected_012
     # Test millionth lexicographic permutation of digits 0..9
     assert problem_024.solve() == "2783915460"
+
+def test_problem_025():
+    # Test examples: F_1 = 1 (1 digit), F_7 = 13 (2 digits), F_12 = 144 (3 digits)
+    assert problem_025.solve(1) == 1
+    assert problem_025.solve(2) == 7
+    assert problem_025.solve(3) == 12
+    # Test first Fibonacci number to contain 1000 digits
+    assert problem_025.solve(1000) == 4782
+
 
 
 
