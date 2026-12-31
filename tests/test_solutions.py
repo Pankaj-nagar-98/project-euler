@@ -29,6 +29,7 @@ from solutions import (
     problem_025,
     problem_026,
     problem_027,
+    problem_028,
 )
 
 def test_problem_001():
@@ -176,6 +177,14 @@ def test_problem_027():
     assert problem_027.consecutive_prime_count(-79, 1601) == 80
     # Test target |a| < 1000 and |b| <= 1000
     assert problem_027.solve(1000, 1000) == -59231
+
+def test_problem_028():
+    # Test 1x1 and 5x5 examples from problem description
+    assert problem_028.solve(1) == 1
+    assert problem_028.solve(5) == 101
+    # Test 1001x1001 spiral
+    assert problem_028.solve(1001) == 669171001
+
 
 
 
